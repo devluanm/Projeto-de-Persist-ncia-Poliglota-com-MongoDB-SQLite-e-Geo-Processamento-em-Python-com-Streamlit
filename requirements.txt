@@ -1,0 +1,7 @@
+streamlit
+pymongo
+geopy
+folium
+streamlit-folium
+geopandas
+pandas
